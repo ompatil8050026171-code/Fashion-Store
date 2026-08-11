@@ -87,7 +87,7 @@ Users can manage their account and access their shopping-related information.
 ## Backend
 
 - Java
-- Spring MVC
+- Servlets
 - JDBC
 - DAO Pattern
 - MVC Architecture
