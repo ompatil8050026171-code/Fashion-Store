@@ -8,7 +8,7 @@ FashionStore is a full-stack online fashion shopping web application where users
 
 FashionStore provides a simple and user-friendly interface for online fashion shopping.
 
-The application is developed using **Java, Spring MVC, JSP, JDBC, MySQL, HTML, CSS, and JavaScript**.
+The application is developed using **Java, Servlets, JSP, JDBC, MySQL, HTML, CSS**.
 
 The project follows the **MVC architecture** and uses the **DAO design pattern** to separate database operations from the application logic.
 
