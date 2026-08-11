@@ -546,20 +546,6 @@ This project demonstrates the practical use of several Java and Spring concepts:
 - Exception Handling
 - MySQL Database Connectivity
 
-### 🏗️ Architecture Used
-
-```text
-Spring MVC
-     +
-DAO Pattern
-     +
-JDBC
-     +
-MySQL
-     +
-JSP
-
-```
 🚀 Future Enhancements
 
 Possible future improvements include:
